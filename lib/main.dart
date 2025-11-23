@@ -59,7 +59,7 @@ class _AppleStatusScreenState extends State<AppleStatusScreen> {
 
   // Lógica para determinar el texto y el color basado en el estado local
   String get _appleStatusText {
-    return _currentCondition == AppleCondition.ripe ? 'MADURA' : 'MALOGRADA';
+    return _currentCondition == AppleCondition.ripe ? 'MADURO' : 'MALOGRADA';
   }
 
   Color get _statusColor {
@@ -140,7 +140,7 @@ class _AppleStatusScreenState extends State<AppleStatusScreen> {
       // Botón flotante para simular la nueva lectura
       floatingActionButton: FloatingActionButton.extended(
         onPressed: _toggleCondition,
-        label: Text(_currentCondition == AppleCondition.ripe ? 'Simular MALOGRADA' : 'Simular MADURA'),
+        label: Text(_currentCondition == AppleCondition.ripe ? 'Simular MALOGRADA' : 'Simular MADURO'),
         icon: Icon(_currentCondition == AppleCondition.ripe ? Icons.bug_report : Icons.check_circle),
         backgroundColor: _statusColor,
         foregroundColor: Colors.white,
